@@ -59,7 +59,7 @@ router.post(
         .doc(mealId)
         .set(
           {
-            createdAt: Date.now(),
+            createdAt: new Date().toISOString(),
             title,
             image,
           },
